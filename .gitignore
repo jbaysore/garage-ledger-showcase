@@ -1,0 +1,36 @@
+# Dependencies and generated output
+node_modules/
+.next/
+.nuxt/
+.output/
+dist/
+build/
+coverage/
+.cache/
+*.tsbuildinfo
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local databases and uploaded files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+uploads/
+
+# Logs and operating system files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+data/
+backups/
+test-results/
+playwright-report/
+runtime/
+*.sqlite-*
+*.sqlite3-*
